@@ -1,9 +1,9 @@
-package com.neurovida.controllers;
+package BioManageSys.controlador;
 
-import com.neurovida.models.Equipment;
-import com.neurovida.models.EquipmentType;
-import com.neurovida.patterns.EquipmentRepository;
-import com.neurovida.patterns.MockEquipmentRepository;
+import BioManageSys.modelo.Equipment;
+import BioManageSys.modelo.EquipmentType;
+import BioManageSys.patterns.EquipmentRepository;
+import BioManageSys.patterns.MockEquipmentRepository;
 import java.time.LocalDate;
 import java.util.List;
 

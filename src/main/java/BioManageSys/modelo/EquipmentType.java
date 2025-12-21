@@ -1,4 +1,4 @@
-package com.neurovida.models;
+package BioManageSys.modelo;
 
 public enum EquipmentType {
     DIAGNOSTICO_IMAGEN("Diagnóstico por Imagen"),

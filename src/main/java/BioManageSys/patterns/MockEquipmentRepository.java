@@ -1,8 +1,8 @@
-package com.neurovida.patterns;
+package BioManageSys.patterns;
 
-import com.neurovida.models.Equipment;
-import com.neurovida.models.EquipmentStatus;
-import com.neurovida.models.EquipmentType;
+import BioManageSys.modelo.Equipment;
+import BioManageSys.modelo.EquipmentStatus;
+import BioManageSys.modelo.EquipmentType;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;

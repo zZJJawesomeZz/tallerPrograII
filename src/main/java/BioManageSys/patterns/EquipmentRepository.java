@@ -1,6 +1,6 @@
-package com.neurovida.patterns;
+package BioManageSys.patterns;
 
-import com.neurovida.models.Equipment;
+import BioManageSys.modelo.Equipment;
 import java.util.List;
 
 /**

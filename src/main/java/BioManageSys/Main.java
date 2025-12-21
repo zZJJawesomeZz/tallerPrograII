@@ -1,6 +1,6 @@
-package com.neurovida;
+package BioManageSys;
 
-import com.neurovida.views.MainFrame;
+import BioManageSys.vista.MainFrame;
 import javax.swing.SwingUtilities;
 
 public class Main {

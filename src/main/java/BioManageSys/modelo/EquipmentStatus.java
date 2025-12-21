@@ -1,4 +1,4 @@
-package com.neurovida.models;
+package BioManageSys.modelo;
 
 public enum EquipmentStatus {
     COMPRA("En Proceso de Compra"),

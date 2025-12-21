@@ -1,4 +1,4 @@
-package com.neurovida.views;
+package BioManageSys.vista;
 
 import javax.swing.JFrame;
 import javax.swing.JTabbedPane;

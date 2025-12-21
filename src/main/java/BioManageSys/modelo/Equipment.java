@@ -1,4 +1,4 @@
-package com.neurovida.models;
+package BioManageSys.modelo;
 
 import java.time.LocalDate;
 
